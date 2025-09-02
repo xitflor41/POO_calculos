@@ -32,7 +32,13 @@ public class Calculos {
      * @return cantidad de vocales
      */
     int vocales(String texto) {
-        throw new UnsupportedOperationException("En construcción.");
+        int contador = 0;
+        for (char c : texto.toCharArray()) {
+            if ("aeiouAEIOU".indexOf(c) != -1) {
+                contador++;
+            }
+        }
+        return contador;
     }
 
     /**
